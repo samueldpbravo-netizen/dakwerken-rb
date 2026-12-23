@@ -114,6 +114,9 @@ dialog.brief[open] { animation: brief .38s cubic-bezier(.2,.8,.2,1); }
 @media (min-width: 2700px) { :root { --max: 1900px; } body { font-size: 21px; } .knop { font-size: 19px; } .top nav a { font-size: 19px; } }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; animation-delay: 0s !important; transition-duration: .01ms !important; transition-delay: 0s !important; } html { scroll-behavior: auto; } .js [data-in] { opacity: 1; transform: none; } }
 
+/* voet: één klein balkje */
+.voet .wrap { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 4px 28px; min-height: 52px; padding-block: 12px; font-size: 13.5px; line-height: 1.5; } .voet p { margin: 0; } .voet .links { display: flex; flex-wrap: wrap; gap: 4px 20px; } .voet a { color: inherit; text-underline-offset: 3px; }
+
 /* laadscherm */
 .laad { display: none; }
 .laadt .laad, .opent .laad { position: fixed; inset: 0; z-index: 300; display: grid; place-items: center; pointer-events: none; overflow: hidden; }

@@ -29,6 +29,7 @@ Gewone HTML, CSS en JavaScript, geen bouwstap. Openen kan met `index.html`, onli
 - `js/zaak.js`: gegevens van de zaak (openingsuren, telefoon). Hier pas je de uren aan.
 - `js/site.js`: de functies van deze site. `js/basis.js`: menu, live openingsuren, berichtvenster. `js/laad.js`: laadscherm.
 - `css/site.css`: de stijl van de zaak. `css/basis.css`: gedeelde bouwstenen.
+- `3d/`: het 3D-model met de viewer (three.js). `img/` bevat een gewone foto ervan voor toestellen zonder 3D.
 - Testen op een ander moment: zet `?nu=5-10:30` achter het adres (0 is maandag, dan het uur).
 
 Zodra de zaak akkoord is: demobalk weg, `noindex` weg, foto's van de zaak erin en de knoppen laten versturen in plaats van het voorbeeld tonen.
